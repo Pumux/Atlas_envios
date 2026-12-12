@@ -1,0 +1,22 @@
+CREATE DATABASE IF NOT EXISTS atlas_bd;
+USE atlas_bd;
+
+CREATE TABLE clientes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    rut VARCHAR(15) NOT NULL UNIQUE,
+    nombre VARCHAR(100) NOT NULL,
+    telefono VARCHAR(20) NOT NULL
+);
+
+CREATE TABLE envios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    codigo VARCHAR(10) NOT NULL UNIQUE,
+    destino VARCHAR(100) NOT NULL,
+    peso_kg DOUBLE NOT NULL,
+    tipo_envio VARCHAR(20) NOT NULL,
+    estado VARCHAR(20) NOT NULL,
+    dato_extra_num INT NOT NULL,
+    dato_extra_bool BOOLEAN NOT NULL,
+    cliente_id INT NOT NULL,
+    FOREIGN KEY (cliente_id) REFERENCES clientes(id)
+);

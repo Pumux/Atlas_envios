@@ -1,0 +1,32 @@
+.root {
+    -fx-background-color: #f4f6f9;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.label-titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2937;
+}
+
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-padding: 7px 14px;
+    -fx-background-radius: 5px;
+}
+
+.button:hover {
+    -fx-background-color: #1d4ed8;
+    -fx-cursor: hand;
+}
+
+.button-eliminar {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}
+
+.button-eliminar:hover {
+    -fx-background-color: #b91c1c;
+}
